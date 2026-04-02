@@ -1,0 +1,5 @@
+{
+  "name": "SecureBlock Vote",
+  "description": "A full-stack e-voting system featuring RSA digital signatures, SHA-256 hashing, and blockchain-inspired integrity for secure elections.",
+  "requestFramePermissions": []
+}
